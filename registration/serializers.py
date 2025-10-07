@@ -1,7 +1,8 @@
 from rest_framework import serializers
-from . models import UserRegistration
+from .models import Registration
+
 
 class RegistrationSerializer(serializers.ModelSerializer):
-     class Meta:
-         model = UserRegistration
-         fields = '__all___'
+    class Meta:
+        model = Registration
+        fields = '__all__'
