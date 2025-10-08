@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "MyProject",
+    "slug": "myproject",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./MyFrontend/assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./MyFrontend/assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./MyFrontend/assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./MyFrontend/assets/favicon.png"
+    }
+  }
+}
